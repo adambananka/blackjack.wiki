@@ -52,4 +52,4 @@
   * can be changed by altering constants `FILE_NAME` and `FILE_ENCODE` in `ResultManager` class
 
 ## Basic strategy
-![](http://casinosis.blogspot.com/2013/03/wizard-of-odds-blackjack.html)
+![](https://cdn.casinogamblingstrategy.org/wp-content/uploads/2018/02/Basic-Blackjack-Strategy-Chart.png)
